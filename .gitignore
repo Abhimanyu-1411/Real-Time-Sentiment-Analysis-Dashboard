@@ -1,0 +1,43 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python artifacts and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.pytest_info/
+.hypothesis/
+.coverage
+.coverage.*
+build/
+dist/
+
+# Local databases and runtime data
+*.db
+*.sqlite
+*.sqlite3
+data/*.db
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Hugging Face / ML caches
+.cache/
+.huggingface/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+# Optional dependencies for the RoBERTa sentiment engine and TweetEval benchmark.
+# Keep these separate from requirements.txt so the base dashboard stays lightweight.
+transformers>=4.40.0
+torch>=2.0.0
+datasets>=2.18.0
+pyarrow<27
